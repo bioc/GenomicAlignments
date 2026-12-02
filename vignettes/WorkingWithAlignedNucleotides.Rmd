@@ -4,7 +4,7 @@ author:
 - name: "Hervé Pagès"
 - name: "Halimat C. Atanda"
   affiliation: "Vignette translation from Sweave to Rmarkdown / HTML"
-date: "Last modified: January 2014; Compiled:`r format(Sys.Date(), '%B %d %Y')`"
+date: "Last modified: December 2026; Compiled:`r format(Sys.Date(), '%B %d %Y')`"
 package: GenomicAlignments
 output: BiocStyle::html_document
 vignette: >
@@ -198,7 +198,7 @@ Some reads contain up to 3 gaps (i.e. span 3 splice junctions).
 
 # Put the read sequences and reference sequences "side by side"
 
-TODO (with `sequenceLayer`)
+TODO (with `cigarillo::project_sequences()`)
 
 # OLD STUFF (needs to be recycled/updated)
 

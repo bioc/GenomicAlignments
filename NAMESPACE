@@ -100,19 +100,7 @@ exportMethods(
 ###
 
 export(
-    validCigar,
-    CIGAR_OPS,
-    explodeCigarOps, explodeCigarOpLengths,
-    cigarToRleList,
-    cigarRangesAlongReferenceSpace,
-    cigarRangesAlongQuerySpace,
-    cigarRangesAlongPairwiseSpace,
     extractAlignmentRangesOnReference,
-    cigarWidthAlongReferenceSpace,
-    cigarWidthAlongQuerySpace,
-    cigarWidthAlongPairwiseSpace,
-    cigarNarrow, cigarQNarrow,
-    cigarOpTable,
 
     GAlignments,
     GAlignmentPairs,
@@ -134,7 +122,6 @@ export(
     readTopHatJunctions,
     readSTARJunctions,
 
-    sequenceLayer,
     pileLettersAt,
     stackStringsFromGAlignments, stackStringsFromBam, alphabetFrequencyFromBam,
 

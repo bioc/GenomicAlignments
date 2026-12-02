@@ -18,10 +18,10 @@
   \code{alphabetFrequencyFromBam} computes the alphabet frequency of the
   reads over a user-specified region.
 
-  All these functions take into account the CIGAR of each read to \emph{lay}
-  the read sequence (or its quality string) alongside the reference space.
-  This step ensures that each nucleotide in a read is associated with the
-  correct position on the reference sequence.
+  All these functions take into account the CIGAR string of each read
+  to \emph{project} the read sequence (or its quality string) onto
+  the "reference space". This step ensures that each nucleotide in a
+  read is associated with the correct position on the reference sequence.
 }
 
 \usage{
@@ -59,9 +59,11 @@ alphabetFrequencyFromBam(file, index=file, param, what="seq", ...)
     the read quality strings will be stacked.
   }
   \item{D.letter, N.letter}{
-    A single letter used as a filler for injections. The 2 arguments are
-    passed down to the \code{\link{sequenceLayer}} function.
-    See \code{?\link{sequenceLayer}} for more details.
+    A single letter used as a filler for injections. The 2 arguments
+    are passed down to the \code{\link[cigarillo]{project_sequences}()}
+    function from the \pkg{cigarillo} package.
+    See \code{?cigarillo::\link[cigarillo]{project_sequences}} for more
+    information.
   }
   \item{Lpadding.letter, Rpadding.letter}{
     A single letter to use for padding the sequences on the left, and another
@@ -101,9 +103,10 @@ alphabetFrequencyFromBam(file, index=file, param, what="seq", ...)
     \item Subset \link{GAlignments} object \code{x} to keep only the
           alignments that overlap with the specified region.
 
-    \item Lay the sequences in \code{x} alongside the reference space,
-          using their CIGARs. This is done with the
-          \code{\link{sequenceLayer}} function.
+    \item Project the sequences in \code{x} onto the "reference space",
+          based on the CIGAR strings that they are associated with. This is
+          done with the \code{cigarillo::\link[cigarillo]{project_sequences}}
+          function.
 
     \item Stack them on the specified region. This is done with the
           \code{\link[Biostrings]{stackStrings}} function defined in the
@@ -162,8 +165,9 @@ alphabetFrequencyFromBam(file, index=file, param, what="seq", ...)
           sequences (or their quality strings) from a BAM file (via a
           \link{GAlignments} object).
 
-    \item The \code{\link{sequenceLayer}} function for laying read sequences
-          alongside the reference space, using their CIGARs.
+    \item The \code{\link[cigarillo]{project_sequences}} function in
+          the \pkg{cigarillo} package for projecting read sequences
+          onto the "reference space", based on their CIGAR strings.
 
     \item The \code{\link[Biostrings]{stackStrings}} function in the
           \pkg{Biostrings} package for stacking an arbitrary

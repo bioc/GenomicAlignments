@@ -10,7 +10,7 @@ biocViews: Infrastructure, DataImport, Genetics, Sequencing, RNASeq, SNP,
 URL: https://bioconductor.org/packages/GenomicAlignments
 Video: https://www.youtube.com/watch?v=2KqBSbkfhRo , https://www.youtube.com/watch?v=3PK_jx44QTs
 BugReports: https://github.com/Bioconductor/GenomicAlignments/issues
-Version: 1.51.0
+Version: 1.51.1
 License: Artistic-2.0
 Encoding: UTF-8
 Authors@R: c(
@@ -35,7 +35,7 @@ Suggests: SummarizedExperiment, ShortRead, rtracklayer, BSgenome,
 	BSgenome.Dmelanogaster.UCSC.dm3, BSgenome.Hsapiens.UCSC.hg19,
 	DESeq2, edgeR, RUnit, knitr, BiocStyle
 Collate: utils.R
-	cigar-utils.R
+	extractAlignmentRangesOnReference.R
 	GAlignments-class.R
 	GAlignmentPairs-class.R
 	GAlignmentsList-class.R
@@ -44,7 +44,6 @@ Collate: utils.R
 	findMateAlignment.R
 	readGAlignments.R
 	junctions-methods.R
-	sequenceLayer.R
 	pileLettersAt.R
 	stackStringsFromGAlignments.R
 	intra-range-methods.R

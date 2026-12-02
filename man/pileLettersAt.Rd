@@ -87,8 +87,9 @@ pileLettersAt(x, seqnames, pos, cigar, at)
 
     \item \link{GAlignments} objects.
 
-    \item \link{cigar-utils} for the CIGAR utility functions used internally
-          by \code{pileLettersAt}.
+    \item \link[cigarillo]{cigars_as_ranges_along_ref} in the \pkg{cigarillo}
+          package for the low-level CIGAR utility functions used internally by
+          \code{pileLettersAt}.
   }
 }
 

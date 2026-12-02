@@ -61,8 +61,9 @@ setMethod("narrow", "GappedReads",
     function(x, start=NA, end=NA, width=NA, use.names=TRUE)
     {
         stop("coming soon")
-        ## ans_cigar <- cigarNarrow(cigar(x),
-        ##                          start=start, end=end, width=width)
+        ## ans_cigar <-
+        ##     narrow_cigars_along_ref(cigar(x),
+        ##                             start=start, end=end, width=width)
         ## ans_start <- start(x) + attr(ans_cigar, "rshift")
         ## updateCigarAndStart(x, cigar=ans_cigar, start=ans_start)
     }
@@ -94,8 +95,9 @@ setMethod("qnarrow", "GappedReads",
     function(x, start=NA, end=NA, width=NA)
     {
         stop("coming soon")
-        ## ans_cigar <- cigarQNarrow(cigar(x),
-        ##                           start=start, end=end, width=width)
+        ## ans_cigar <-
+        ##     narrow_cigars_along_query(cigar(x),
+        ##                               start=start, end=end, width=width)
         ## ans_start <- start(x) + attr(ans_cigar, "rshift")
         ## updateCigarAndStart(x, cigar=ans_cigar, start=ans_start)
     }
